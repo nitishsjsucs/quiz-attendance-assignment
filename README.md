@@ -1,3 +1,8 @@
+## Video Tutorials
+
+*   [Python Tutorial](https://youtu.be/MTir2HneWrk)
+*   [Pandas Tutorial](https://youtu.be/YGZEC_tmCcU)
+
 # Python Tutorial Complete - Jupyter Notebook
 
 This repository contains a comprehensive Python 3 tutorial based on Derek Banas' "Learn Python in One Video" tutorial.
